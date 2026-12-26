@@ -12,7 +12,7 @@ public class Questao03 {
        
         System.out.print("Digite um numero inteiro: ");   
         int numInteiro = entrada.nextInt(); 
-        //numInteiro = numInteiro - 1; // Está sendo atribuido a variável numInteiro ela mesma menos 1.
+        numInteiro = numInteiro - 1; // Está sendo atribuido a variável numInteiro ela mesma menos 1.
         
         // Poderiamos fazer essa atribuição de - 1 para numInteiro de uma forma diferente, usando decremento: 
         // numInteiro--;

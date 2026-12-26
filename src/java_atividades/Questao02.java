@@ -13,7 +13,7 @@ public class Questao02 {
         System.out.print("Digite um numero inteiro: ");
         
         int numInteiro = teclado.nextInt(); // Aqui ocorre a leitura da entrada de dados: teclado.nextInt(). O valor digitado será atribuido para a variável numInteiro declarado nesta mesma linha.
-        //numInteiro = numInteiro + 1; // Está sendo atribuido a variável numInteiro ela mesma mais 1.
+        numInteiro = numInteiro + 1; // Está sendo atribuido a variável numInteiro ela mesma mais 1.
         
         // Poderiamos fazer essa atribuição de + 1 para numInteiro de uma forma diferente, usando incremento: 
         // numInteiro++;
